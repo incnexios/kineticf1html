@@ -73,6 +73,13 @@
     c.out = {mode, ot: mode === 'OVERTAKE', sm, dP: ers, soc: Math.round(c.soc / ES * 100)};
   }
 
+  // ---- direct input for replay ----
+  window.KEE = {
+    positions(list){ for (const p of list){ const h = pos[p.n] || (pos[p.n] = []); h.push(p); if (h.length > 100) h.shift(); } },
+    samples(list){ const rows = new Map(buildRows().map(r => [String(r.num), r])); for (const s of list) step(s.n, s.t, s.ch, rows.get(s.n)); },
+    reset(){ for (const k in cars) delete cars[k]; for (const k in pos) delete pos[k]; }
+  };
+
   // ---- hook into the page ----
   const get = n => car(String(n)).out;
   OTM.feed = n => get(n);                       // HUD badge now uses this estimator

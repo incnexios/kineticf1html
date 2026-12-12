@@ -3,7 +3,7 @@
      <script src="/ee-addon.js"></script>                                             */
 (() => {
   // Tunable assumptions
-  const MASS = 808, CDA = {corner: 1.35, straight: 1.00}, ICE_WHEEL = 370, CRR = 0.015, RHO = 1.18;
+  const MASS = 808, CDA = {corner: 1.35, straight: 1.00}, ICE_WHEEL = 390, CRR = 0.015, RHO = 1.18;
   const ES = 4.0, RECHARGE = 8.5;   // MJ
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const stdCap = v => v < 340 ? Math.min(350, 1800 - 5 * v) : v < 345 ? 6900 - 20 * v : 0;

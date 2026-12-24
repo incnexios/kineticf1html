@@ -325,6 +325,7 @@
     .hero-h1 { font-size: 26px; }
     .content-scroll { padding: 14px 16px; }
   }
+  .m-track { display: block; width: 100%; height: auto; margin: 8px 0 12px; }
 </style>
 </head>
 <body>
@@ -431,6 +432,31 @@
     bahrain: "images/calendar/bahrain.avif"
   };
 
+  /* ---------------- F1 header + detailed track images ---------------- */
+  const IMAGE_BASE = "https://raw.githubusercontent.com/denuwanbogoda33/Kinetic-f1-test/main/";
+  const HEADER_DIR = IMAGE_BASE + "track-header/";
+  const TRACK_DIR = IMAGE_BASE + "trackdetailed/";
+  // [header file name, track file name, ...Ergast/Jolpica circuit ids]
+  const F1_IMAGES = [
+    ["Bahrain","sakhir","bahrain"], ["Saudi_Arabia","jeddah","jeddah"], ["Australia","melbourne","albert_park"],
+    ["Japan","suzuka","suzuka"], ["China","shanghai","shanghai"], ["Miami","miami","miami"],
+    ["Canada","montreal","villeneuve","montreal"], ["Monaco","montecarlo","monaco"],
+    ["Portugal","algarveinternationalcircuit","portimao"], ["Great Britain","silverstone","silverstone"],
+    ["Austria","spielberg","red_bull_ring"], ["Belgium","spafrancorchamps","spa","spa_francorchamps"],
+    ["Hungary","hungaroring","hungaroring"], ["Italy","monza","monza"], ["Spain","madring","madring"],
+    ["Azerbaijan","baku","baku"], ["Turkey","istanbul","istanbul"], ["Singapore","singapore","marina_bay","singapore"],
+    ["USA","austin","americas","cota"], ["Mexico","mexicocity","rodriguez","mexico_city"],
+    ["Brazil","interlagos","interlagos"], ["Las Vegas","lasvegas","vegas","las_vegas"],
+    ["Qatar","lusail","losail","lusail"], ["Abu Dhabi","yasmarina","yas_marina"]
+  ];
+  const HEADER_IMAGES = {}, TRACK_IMAGES = {};
+  F1_IMAGES.forEach(function (row) {
+    row.slice(2).forEach(function (id) {
+      HEADER_IMAGES[id] = HEADER_DIR + encodeURIComponent("header-" + row[0]) + (row[0] === "Spain" ? ".jpg" : ".webp");
+      TRACK_IMAGES[id] = TRACK_DIR + "2027track" + row[1] + "detailed.webp";
+    });
+  });
+
   const SESSION_META = {
     FirstPractice:   { label: "Practice 1",        duration: 60 },
     SecondPractice:  { label: "Practice 2",        duration: 60 },
@@ -473,9 +499,13 @@
   }
 
   function photoImgHtml(circuitId, cls, eager) {
-    const url = CIRCUIT_IMAGES[circuitId];
+    const old = CIRCUIT_IMAGES[circuitId];
+    const url = HEADER_IMAGES[circuitId] || old;
     if (!url) return "";
-    return '<img class="' + cls + '" src="' + url + '" alt="" ' +
+    // If the new header is missing, fall back to the previous photo
+    const fallback = old && old !== url
+      ? ' onerror="this.onerror=null;this.src=\'' + old + '\'"' : '';
+    return '<img class="' + cls + '" src="' + url + '" alt=""' + fallback + ' ' +
            (eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"') +
            ' decoding="async" />';
   }
@@ -600,7 +630,7 @@
     const first = sessions[0], last = sessions[sessions.length - 1];
 
     const html = [];
-    const hasHeroPhoto = !!CIRCUIT_IMAGES[race.Circuit.circuitId];
+    const hasHeroPhoto = !!(HEADER_IMAGES[race.Circuit.circuitId] || CIRCUIT_IMAGES[race.Circuit.circuitId]);
     html.push('<div class="hero-photo">');
     if (!hasHeroPhoto) html.push('<div class="placeholder-art"></div>');
     html.push(photoImgHtml(race.Circuit.circuitId, "hero-img", true));
@@ -691,7 +721,7 @@
       const loc = race.Circuit.Location;
       const first = sessions[0], last = sessions[sessions.length - 1];
       const hasSprint = !!race.Sprint;
-      const hasCardPhoto = !!CIRCUIT_IMAGES[race.Circuit.circuitId];
+      const hasCardPhoto = !!(HEADER_IMAGES[race.Circuit.circuitId] || CIRCUIT_IMAGES[race.Circuit.circuitId]);
       let cardCls = "race-card";
       if (st.status === "completed" && dimPast) cardCls += " is-past";
       if (st.status === "live") cardCls += " is-current";
@@ -744,6 +774,12 @@
     html.push('</div>');
 
     html.push('<div class="modal-tz-note">Showing session times converted to your local timezone (' + htmlSafe(localTz) + ').</div>');
+
+    const track = TRACK_IMAGES[race.Circuit.circuitId];
+    if (track) {
+      html.push('<img class="m-track" src="' + track + '" alt="' + htmlSafe(race.Circuit.circuitName) +
+                ' track layout" onerror="this.remove()" />');
+    }
 
     html.push('<ul class="modal-sessions">');
     sessions.forEach(function (s, i) {

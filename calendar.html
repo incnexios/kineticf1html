@@ -326,6 +326,12 @@
     .content-scroll { padding: 14px 16px; }
   }
   .m-track { display: block; width: 100%; height: auto; margin: 8px 0 12px; }
+  .m-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 6px; margin: 8px 20px; font-size: 12px; }
+  .m-stat { background: rgba(255,255,255,0.06); border-radius: 8px; padding: 6px 8px; }
+  .m-stat span { display: block; font-size: 10px; opacity: 0.6; }
+  .m-stat b { text-transform: capitalize; }
+  .m-about { margin: 8px 20px 12px; font-size: 12px; line-height: 1.5; }
+  .m-about a { color: inherit; }
 </style>
 </head>
 <body>
@@ -456,6 +462,84 @@
       TRACK_IMAGES[id] = TRACK_DIR + "2027track" + row[1] + "detailed.webp";
     });
   });
+
+  /* ---------------- circuit info: f1api.dev + Wikipedia ---------------- */
+  const F1API = "https://f1api.dev/api/circuits";
+  const jsonCache = {};
+  function cachedJson(url) {
+    if (!jsonCache[url]) {
+      jsonCache[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      });
+      jsonCache[url].catch(function () { delete jsonCache[url]; }); // allow a retry
+    }
+    return jsonCache[url];
+  }
+
+  function wikiTitle(url) {
+    const m = String(url || "").match(/wikipedia\.org\/wiki\/([^?#]+)/);
+    if (!m) return "";
+    try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+  }
+
+  // Jolpica and f1api use different circuit ids, so match on the Wikipedia link first
+  function findCircuit(circuit) {
+    return cachedJson(F1API + "?limit=200").then(function (data) {
+      const list = data.circuits || data.circuit || [];
+      const title = wikiTitle(circuit.url).toLowerCase();
+      const city = String(circuit.Location.locality || "").toLowerCase();
+      const hit =
+        list.find(function (c) { return title && wikiTitle(c.url).toLowerCase() === title; }) ||
+        list.find(function (c) { return c.circuitId === circuit.circuitId; }) ||
+        list.find(function (c) { return city && String(c.city || "").toLowerCase() === city; });
+      if (!hit) throw new Error("circuit not found");
+      return cachedJson(F1API + "/" + encodeURIComponent(hit.circuitId)).then(function (d) {
+        const c = d.circuit || d.circuits;
+        return (Array.isArray(c) ? c[0] : c) || hit;
+      });
+    });
+  }
+
+  function statsHtml(c) {
+    const metres = parseFloat(c.circuitLength);
+    const rows = [
+      ["Length", metres ? (metres > 100 ? metres / 1000 : metres).toFixed(3) + " km" : ""],
+      ["Corners", c.numberOfCorners || c.corners],
+      ["First GP", c.firstParticipationYear],
+      ["Lap record", String(c.lapRecord || "").replace(/^(\d+:\d\d):(\d+)$/, "$1.$2")],
+      ["Set by", [String(c.fastestLapDriverId || "").replace(/_/g, " "), c.fastestLapYear].filter(Boolean).join(", ")]
+    ];
+    return rows.filter(function (r) { return r[1]; }).map(function (r) {
+      return '<div class="m-stat"><span>' + r[0] + '</span><b>' + htmlSafe(r[1]) + '</b></div>';
+    }).join("");
+  }
+
+  function loadCircuitInfo(circuit) {
+    const stats = document.getElementById("mStats");
+    const about = document.getElementById("mAbout");
+
+    findCircuit(circuit).then(function (c) {
+      stats.innerHTML = statsHtml(c);
+    }).catch(function (e) {
+      console.warn("f1api:", e.message);
+      stats.textContent = "Circuit stats unavailable.";
+    });
+
+    const title = wikiTitle(circuit.url);
+    if (!title) return;
+    cachedJson("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title))
+      .then(function (d) {
+        if (!d.extract) return;
+        // first few sentences, up to about 320 characters
+        const parts = d.extract.split(/(?<=[.!?])\s+(?=[A-Z])/);
+        let text = parts.shift();
+        while (parts.length && (text + " " + parts[0]).length <= 320) text += " " + parts.shift();
+        about.innerHTML = '<p>' + htmlSafe(text) + '</p><a href="' + htmlSafe(circuit.url) +
+          '" target="_blank" rel="noopener">Wikipedia</a> · CC BY-SA';
+      })
+      .catch(function (e) { console.warn("wikipedia:", e.message); });
+  }
 
   const SESSION_META = {
     FirstPractice:   { label: "Practice 1",        duration: 60 },
@@ -781,6 +865,9 @@
                 ' track layout" onerror="this.remove()" />');
     }
 
+    html.push('<div class="m-stats" id="mStats">Loading circuit info…</div>');
+    html.push('<div class="m-about" id="mAbout"></div>');
+
     html.push('<ul class="modal-sessions">');
     sessions.forEach(function (s, i) {
       let cls = "";
@@ -797,6 +884,7 @@
     document.getElementById("modalWindow").innerHTML = html.join("");
     document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
     document.getElementById("modalOverlay").classList.add("open");
+    loadCircuitInfo(race.Circuit);
   }
 
   function closeModal() {

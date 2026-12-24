@@ -484,8 +484,8 @@
     });
   });
 
-  /* ---------------- circuit info: f1api.dev + Wikipedia ---------------- */
-  const F1API = "https://f1api.dev/api/circuits";
+  /* ---------------- circuit info: circuitinfo.json + Wikipedia ---------------- */
+  const CIRCUIT_INFO_URL = "circuitinfo.json";
   const jsonCache = {};
   function cachedJson(url) {
     if (!jsonCache[url]) {
@@ -504,21 +504,15 @@
     try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
   }
 
-  // Jolpica and f1api use different circuit ids, so match on the Wikipedia link first
+  // Ids that differ between Jolpica and circuitinfo.json
+  const INFO_IDS = { madring: "madrid", vegas: "las_vegas" };
+
   function findCircuit(circuit) {
-    return cachedJson(F1API + "?limit=200").then(function (data) {
-      const list = data.circuits || data.circuit || [];
-      const title = wikiTitle(circuit.url).toLowerCase();
-      const city = String(circuit.Location.locality || "").toLowerCase();
-      const hit =
-        list.find(function (c) { return title && wikiTitle(c.url).toLowerCase() === title; }) ||
-        list.find(function (c) { return c.circuitId === circuit.circuitId; }) ||
-        list.find(function (c) { return city && String(c.city || "").toLowerCase() === city; });
-      if (!hit) throw new Error("circuit not found");
-      return cachedJson(F1API + "/" + encodeURIComponent(hit.circuitId)).then(function (d) {
-        const c = d.circuit || d.circuits;
-        return (Array.isArray(c) ? c[0] : c) || hit;
-      });
+    return cachedJson(CIRCUIT_INFO_URL).then(function (data) {
+      const id = circuit.circuitId;
+      const hit = data.circuits.find(function (c) { return c.circuitId === id || c.circuitId === INFO_IDS[id]; });
+      if (!hit) throw new Error("no entry for " + id);
+      return hit;
     });
   }
 
@@ -543,7 +537,7 @@
     findCircuit(circuit).then(function (c) {
       stats.innerHTML = statsHtml(c);
     }).catch(function (e) {
-      console.warn("f1api:", e.message);
+      console.warn("circuitinfo:", e.message);
       stats.textContent = "Circuit stats unavailable.";
     });
 

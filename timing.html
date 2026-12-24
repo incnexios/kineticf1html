@@ -1464,8 +1464,8 @@ const TM=(()=>{
   }
 
 
-  /* ---- Safety car / medical car: the position feed reports them as pseudo-cars #241 (SC) and #243 (medical). Drawn as a car icon instead of a number. ---- */
-  const SPC={241:{k:'sc',lbl:'SC',bg:'#ff9f1a',body:'#14141a',roof:'#ffd23f'},243:{k:'med',lbl:'MED',bg:'#e5383b',body:'#ffffff',roof:'#e5383b'}};
+/* ---- Safety car / medical car: the position feed reports them as pseudo-cars #241 (medical) and #243 (SC). Drawn as a car icon instead of a number. ---- */
+const SPC={241:{k:'med',lbl:'MED',bg:'#e5383b',body:'#ffffff',roof:'#e5383b'},243:{k:'sc',lbl:'SC',bg:'#ff9f1a',body:'#14141a',roof:'#ffd23f'}};
   const spAng={};
   function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
   function drawSpecial(num,p,now,R,qc){

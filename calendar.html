@@ -285,8 +285,9 @@
   }
   .modal-overlay.open { opacity: 1; pointer-events: auto; }
   .modal-window {
-    width: min(480px, 92vw);
-    max-height: 85vh;
+    position: relative;
+    width: min(1270px, 94vw);
+    max-height: 90vh;
     overflow-y: auto;
     background: rgba(18, 18, 22, 0.85);
     backdrop-filter: var(--glass-blur);
@@ -325,13 +326,33 @@
     .hero-h1 { font-size: 26px; }
     .content-scroll { padding: 14px 16px; }
   }
-  .m-track { display: block; width: 100%; height: auto; margin: 8px 0 12px; }
-  .m-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 6px; margin: 8px 20px; font-size: 12px; }
-  .m-stat { background: rgba(255,255,255,0.06); border-radius: 8px; padding: 6px 8px; }
-  .m-stat span { display: block; font-size: 10px; opacity: 0.6; }
-  .m-stat b { text-transform: capitalize; }
-  .m-about { margin: 8px 20px 12px; font-size: 12px; line-height: 1.5; }
+  .m-hero { position: relative; height: clamp(170px, 30vh, 300px); background: #16181d; }
+  .m-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .m-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(10,10,12,0.92)); }
+  .m-hero-text { position: absolute; left: 24px; right: 24px; bottom: 16px; z-index: 1; display: flex; gap: 14px; align-items: flex-end; }
+  .m-hero-text .m-flag { width: 44px; height: 30px; object-fit: cover; border-radius: 4px; margin-bottom: 4px; }
+  .m-hero-text h3 { margin: 2px 0 4px; font-size: clamp(20px, 3vw, 32px); color: #fff; }
+  .m-hero-text .m-sub { font-size: 13px; color: #d4d4d8; }
+  .m-round { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #ff4d4d; }
+  .modal-window > .modal-close { position: absolute; top: 14px; right: 14px; z-index: 2; width: 34px; height: 34px; background: rgba(0,0,0,0.65); }
+  .m-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin: 16px 20px 0; font-size: 15px; }
+  .m-stat { background: rgba(255,255,255,0.06); border-radius: 8px; padding: 8px 12px; }
+  .m-stat span { display: block; font-size: 10px; opacity: 0.6; text-transform: uppercase; }
+  .m-stat b { font-weight: 700; }
+  .m-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; padding: 16px 20px 20px; align-items: start; }
+  .m-track-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 12px; }
+  .m-track { display: block; width: 100%; height: auto; max-height: 460px; object-fit: contain; }
+  .m-grid .modal-sessions { margin: 0; }
+  .m-grid .modal-tz-note { margin: 10px 0 0; }
+  .m-about { margin-top: 12px; font-size: 13px; line-height: 1.6; }
   .m-about a { color: inherit; }
+  @media (max-width: 800px) {
+    .m-grid { display: flex; flex-direction: column; align-items: stretch; }
+    .m-left { display: contents; }
+    .m-track-card { order: 1; }
+    .m-right { order: 2; }
+    .m-about { order: 3; margin: 0; }
+  }
 </style>
 </head>
 <body>
@@ -508,7 +529,7 @@
       ["Corners", c.numberOfCorners || c.corners],
       ["First GP", c.firstParticipationYear],
       ["Lap record", String(c.lapRecord || "").replace(/^(\d+:\d\d):(\d+)$/, "$1.$2")],
-      ["Set by", [String(c.fastestLapDriverId || "").replace(/_/g, " "), c.fastestLapYear].filter(Boolean).join(", ")]
+      ["Set by", [String(c.fastestLapDriverId || "").replace(/_/g, " ").replace(/\b\w/g, function (l) { return l.toUpperCase(); }), c.fastestLapYear].filter(Boolean).join(", ")]
     ];
     return rows.filter(function (r) { return r[1]; }).map(function (r) {
       return '<div class="m-stat"><span>' + r[0] + '</span><b>' + htmlSafe(r[1]) + '</b></div>';
@@ -850,23 +871,27 @@
     const loc = race.Circuit.Location;
 
     const html = [];
-    html.push('<div class="modal-head">');
-    html.push(flagImgHtml(loc.country, "m-flag"));
-    html.push('<div class="m-titles"><h3>' + htmlSafe(race.raceName) + '</h3>' +
-      '<div class="m-sub">' + htmlSafe(race.Circuit.circuitName) + ' · ' + htmlSafe(loc.locality) + ', ' + htmlSafe(loc.country) + '</div></div>');
-    html.push('<button class="modal-close" id="modalCloseBtn">&#10005;</button>');
+    const id = race.Circuit.circuitId;
+    html.push('<div class="m-hero">');
+    html.push(photoImgHtml(id, "m-hero-img", true));
+    html.push('<div class="m-hero-text">' + flagImgHtml(loc.country, "m-flag") +
+      '<div class="m-titles"><div class="m-round">ROUND ' + htmlSafe(race.round) + (race.Sprint ? ' · SPRINT' : '') + '</div>' +
+      '<h3>' + htmlSafe(race.raceName) + '</h3>' +
+      '<div class="m-sub">' + htmlSafe(race.Circuit.circuitName) + ' · ' + htmlSafe(loc.locality) + ', ' + htmlSafe(loc.country) +
+      ' · ' + fmtRange(sessions[0].start, sessions[sessions.length - 1].start) + '</div></div></div>');
     html.push('</div>');
-
-    html.push('<div class="modal-tz-note">Showing session times converted to your local timezone (' + htmlSafe(localTz) + ').</div>');
-
-    const track = TRACK_IMAGES[race.Circuit.circuitId];
-    if (track) {
-      html.push('<img class="m-track" src="' + track + '" alt="' + htmlSafe(race.Circuit.circuitName) +
-                ' track layout" onerror="this.remove()" />');
-    }
+    html.push('<button class="modal-close" id="modalCloseBtn" aria-label="Close">&#10005;</button>');
 
     html.push('<div class="m-stats" id="mStats">Loading circuit info…</div>');
+
+    html.push('<div class="m-grid"><div class="m-left">');
+    const track = TRACK_IMAGES[id];
+    if (track) {
+      html.push('<div class="m-track-card"><img class="m-track" src="' + track + '" alt="' + htmlSafe(race.Circuit.circuitName) +
+                ' track layout" onerror="this.parentNode.remove()" /></div>');
+    }
     html.push('<div class="m-about" id="mAbout"></div>');
+    html.push('</div><div class="m-right">');
 
     html.push('<ul class="modal-sessions">');
     sessions.forEach(function (s, i) {
@@ -880,9 +905,12 @@
         '</li>');
     });
     html.push('</ul>');
+    html.push('<div class="modal-tz-note">Times are in your local timezone (' + htmlSafe(localTz) + ').</div>');
+    html.push('</div></div>');
 
     document.getElementById("modalWindow").innerHTML = html.join("");
     document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    document.getElementById("modalWindow").scrollTop = 0;
     document.getElementById("modalOverlay").classList.add("open");
     loadCircuitInfo(race.Circuit);
   }

@@ -9,14 +9,55 @@
   const stdCap = v => v < 340 ? Math.min(350, 1800 - 5 * v) : v < 345 ? 6900 - 20 * v : 0;
   const cars = {}, pos = {};
   const car = n => cars[n] || (cars[n] = {w: [], soc: ES / 2, harv: 0, net: 0, bias: 0, lap: null, lapT: 0,
-    dirty: true, elig: false, gap: null, prevGap: null, usual: {}, zone: new Set(), run: [], runStart: 0,
+    dirty: true, elig: false, gap: null, prevGap: null, usual: {}, run: new Set(), runStart: 0, runEnd: 0, last: '',
     hits: 0, out: {mode: '—', ot: false, sm: false, dP: 0, soc: null}});
   const neutralised = () => ['4','5','6','7'].includes(String((ks.track || {}).Status ?? (state.TrackStatus || {}).Status ?? ''));
 
-  function cellAt(n, t){            // ~100 m square the car was in
+  // ---- learned Straight Mode zones, saved per circuit in this browser ----
+  const CELL = 300, MIN_RUN = 3000, MAX_BEND = 0.12;   // 30 m squares (feed units are 0.1 m), 3 s, radians
+  const maps = {}; let unsaved = false;
+  function zoneMap(){
+    const k = 'kee-sm:' + (circuitKey || 'unknown');
+    if (!maps[k]){
+      try { maps[k] = JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ maps[k] = {}; }
+    }
+    return maps[k];
+  }
+  setInterval(() => {
+    if (!unsaved) return; unsaved = false;
+    try { for (const k in maps) if (!k.endsWith(':unknown')) localStorage.setItem(k, JSON.stringify(maps[k])); } catch(e){}
+  }, 10000);
+  const inZone = cell => { const h = cell && zoneMap()[cell]; return !!h && h[1] >= 3 && h[0] / h[1] > 0.5; };
+
+  function nearest(n, t){
     let best = null, d = 1000;
     for (const p of pos[n] || []){ const x = Math.abs(p.t - t); if (x < d){ d = x; best = p; } }
-    return best ? Math.round(best.x / 1000) + ',' + Math.round(best.y / 1000) : null;
+    return best;
+  }
+  const cellOf = p => p ? Math.round(p.x / CELL) + ',' + Math.round(p.y / CELL) : null;
+  function isStraight(n, t){
+    const a = nearest(n, t - 1200), b = nearest(n, t - 600), c = nearest(n, t);
+    if (!a || !b || !c || a === b || b === c) return false;
+    const d = Math.atan2(c.y - b.y, c.x - b.x) - Math.atan2(b.y - a.y, b.x - a.x);
+    return Math.abs(Math.atan2(Math.sin(d), Math.cos(d))) < MAX_BEND;
+  }
+  // A visit to a square counts as "zone" if it was part of a flat-out, straight run of MIN_RUN or more.
+  function endRun(c){
+    if (c.runEnd - c.runStart >= MIN_RUN){
+      const m = zoneMap();
+      c.run.forEach(k => { if (m[k]) m[k][0]++; });
+      unsaved = true;
+    }
+    c.run = new Set(); c.runStart = c.runEnd = 0;
+  }
+  function learn(c, n, t, cell, full){
+    if (!cell) return;
+    if (cell !== c.last){ c.last = cell; const m = zoneMap(); (m[cell] || (m[cell] = [0, 0]))[1]++; }
+    if (full && isStraight(n, t)){
+      if (c.runStart && t - c.runEnd > 2000) endRun(c);
+      if (!c.runStart) c.runStart = t;
+      c.runEnd = t; c.run.add(cell);
+    } else if (c.runStart) endRun(c);
   }
   function slope(w){                // least-squares acceleration, m/s²
     const mt = w.reduce((s, p) => s + p.t, 0) / w.length, mv = w.reduce((s, p) => s + p.v, 0) / w.length;
@@ -43,11 +84,11 @@
     if (r && r.laps != null && r.laps !== c.lap) newLap(c, t, r.laps, gap);
     const sc = neutralised(); if (sc || (r && r.pit)) c.dirty = true;
 
-    const cell = cellAt(n, t), full = s.thr >= 98 && !s.brk;
-    if (full){ if (!c.runStart) c.runStart = t; if (cell && t - c.runStart > 500) c.run.push(cell); }
-    else { if (!sc && c.runStart && t - c.runStart >= 4000) c.run.forEach(k => c.zone.add(k)); c.run = []; c.runStart = 0; }
-    const sm = ch['46'] != null ? ch['46'] === 1 : !sc && full && c.zone.has(cell);
-
+    const cell = cellOf(nearest(n, t)), full = s.thr >= 98 && !s.brk;
+    if (!sc && !(r && r.pit)) learn(c, n, t, cell, full);
+    else { c.run = new Set(); c.runStart = c.runEnd = 0; c.last = ''; }
+    const sm = ch['46'] != null ? ch['46'] === 1 : !sc && !(r && r.pit) && full && inZone(cell);
+    c.out = {...c.out, sm};
     if (c.w.length < 3 || dt <= 0 || dt > 2 || s.v < 100) return;
     const v = s.v / 3.6, inertial = MASS * slope(c.w) * v / 1000;
     const drag = 0.5 * RHO * (sm ? CDA.straight : CDA.corner) * (gap < 1.5 ? 0.92 : 1) * v ** 3 / 1000;
@@ -73,9 +114,15 @@
     c.out = {mode, ot: mode === 'OVERTAKE', sm, dP: ers, soc: Math.round(c.soc / ES * 100)};
   }
 
+  function addPos(n, t, x, y){
+    const h = pos[n] || (pos[n] = []);
+    if (!isFinite(t) || (h.length && t <= h[h.length - 1].t)) return;
+    h.push({t, x, y}); if (h.length > 100) h.shift();
+  }
+
   // ---- direct input for replay ----
   window.KEE = {
-    positions(list){ for (const p of list){ const h = pos[p.n] || (pos[p.n] = []); h.push(p); if (h.length > 100) h.shift(); } },
+    positions(list){ for (const p of list) addPos(p.n, p.t, p.x, p.y); },
     samples(list){ const rows = new Map(buildRows().map(r => [String(r.num), r])); for (const s of list) step(s.n, s.t, s.ch, rows.get(s.n)); },
     reset(){ for (const k in cars) delete cars[k]; for (const k in pos) delete pos[k]; }
   };
@@ -88,7 +135,7 @@
   decodePositionBlob = b64 => {
     oldPos(b64);
     try { for (const f of inflateBlob(b64).Position){ const t = sessIso(f.Timestamp);
-      for (const n in f.Entries){ const h = pos[n] || (pos[n] = []); h.push({t, x: f.Entries[n].X, y: f.Entries[n].Y}); if (h.length > 100) h.shift(); } } } catch(e){}
+      for (const n in f.Entries) addPos(n, t, f.Entries[n].X, f.Entries[n].Y); } } catch(e){}
   };
   const oldCar = decodeCarDataBlob;
   decodeCarDataBlob = b64 => {
@@ -100,15 +147,31 @@
     } catch(e){ console.warn('estimator', e); }
   };
 
+  // Backup feed: same estimator when the main car data is stale
+  const oldFp = applyFpTelemetry;
+  applyFpTelemetry = d => {
+    oldFp(d);
+    if (!mainStale(lastMainCar) || !d.car_data_by_driver) return;
+    try {
+      for (const p of d.driver_positions || []) addPos(String(p.driver_number), Date.parse(p.date), p.x, p.y);
+      const rows = new Map(buildRows().map(r => [String(r.num), r]));
+      for (const n in d.car_data_by_driver){
+        const q = d.car_data_by_driver[n] || {}, h = pos[n];
+        if (h && h.length) step(n, h[h.length - 1].t, {'2': q.speed, '3': q.gear,
+          '4': q.throttle <= 100 ? q.throttle : 0, '5': q.brake > 0 ? 1 : 0}, rows.get(n));
+      }
+    } catch(e){ console.warn('estimator (backup)', e); }
+  };
+
   // Timing tower: the dead DRS pill becomes mode + battery
-  const SHORT = {OVERTAKE: 'OT', BOOST: 'BST', STRAIGHT: 'SM', CLIP: 'CLIP'};
   const oldTiming = renderTiming;
   renderTiming = () => {
     oldTiming();
     document.querySelectorAll('#timingList .trow').forEach(row => {
       const p = row.querySelector('.drspill'), o = get(row.dataset.num); if (!p) return;
-      p.textContent = o.soc == null ? '—' : (SHORT[o.mode] ? SHORT[o.mode] + ' ' : '') + '~' + o.soc + '%';
-      p.classList.toggle('open', o.ot || o.mode === 'BOOST');
+      const tag = o.ot ? 'OT' : o.mode === 'BOOST' ? 'BST' : o.sm ? 'SM' : o.mode === 'CLIP' ? 'CLIP' : '';
+      p.textContent = o.soc == null ? (tag || '—') : (tag ? tag + ' ' : '') + '~' + o.soc + '%';
+      p.classList.toggle('open', o.sm || o.ot || o.mode === 'BOOST');
       p.title = 'Estimated mode and battery';
     });
   };

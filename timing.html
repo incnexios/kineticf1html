@@ -1430,7 +1430,7 @@ const TM=(()=>{
     T.cx=(Math.max(...xs)+Math.min(...xs))/2;T.cy=(Math.max(...ys)+Math.min(...ys))/2;T.base=(d.rotation||0)+90;
     T.corners=(d.corners||[]).map(c=>{const a=c.angle*Math.PI/180;return{n:c.number,x:c.trackPosition.x+540*Math.cos(a),y:c.trackPosition.y+540*Math.sin(a)}});
     const near=p=>{let b=1e18,k=0;for(let i=0;i<n;i++){const v=(xs[i]-p.x)**2+(ys[i]-p.y)**2;if(v<b){b=v;k=i}}return k};
-    T.sec=(d.marshalSectors||[]).map(m=>near(m.trackPosition));if(!T.sec.length)T.sec=[0];
+    T.sec=(d.marshalSectors||[]).map((m,i)=>({n:+(m.number??i+1),at:near(m.trackPosition)})).sort((a,b)=>a.n-b.n);
     const cum=[0];for(let i=1;i<n;i++)cum.push(cum[i-1]+Math.hypot(xs[i]-xs[i-1],ys[i]-ys[i-1]));
     const tot=cum[n-1],ix=f=>{const t=tot*f;let lo=0,hi=n-1;while(lo<hi){const m=(lo+hi)>>1;cum[m]<t?lo=m+1:hi=m}return lo};
     T.thirds=[ix(1/6),ix(1/2),ix(5/6)];
@@ -1444,16 +1444,24 @@ const TM=(()=>{
     const m=state.TrackStatus&&state.TrackStatus.Status;
     return(active==='main'&&m!=null)?String(m):fpStatus;
   }
+  const testY=new Set();
+  function testYellow(n){n==null?testY.clear():testY.add(+n)}
   function yellows(){
-    let list=fpRc;
-    const mm=active==='main'&&state.RaceControlMessages&&state.RaceControlMessages.Messages;
-    if(mm)list=Object.values(mm).map(x=>({date:x.Utc||'',flag:x.Flag,scope:x.Scope,sector:x.Sector}));
-    const m=new Map();
-    [...list].sort((a,b)=>a.date<b.date?-1:1).forEach(r=>{
-      const f=r.flag;if(f!=='YELLOW'&&f!=='DOUBLE YELLOW'&&f!=='CLEAR')return;
-      if(r.scope==='Sector'&&r.sector!=null)f==='CLEAR'?m.delete(r.sector):m.set(r.sector,1);
-      else if(r.scope==='Track'&&f==='CLEAR')m.clear();
-    });return m;
+    let list=getRC();if(!list.length)list=fpRc;
+    const m=new Set();
+    for(const r of list){
+      const msg=String(r.Message||r.message||'').toUpperCase();
+      const flag=String(r.Flag||r.flag||'').toUpperCase();
+      const scope=String(r.Scope||r.scope||'').toUpperCase();
+      const hit=msg.match(/TRACK SECTOR\s+(\d+)/);
+      const sec=Number(r.Sector??r.sector??(hit&&hit[1]));
+      const isY=flag.includes('YELLOW')||/YELLOW IN TRACK SECTOR/.test(msg);
+      const isC=flag==='CLEAR'||flag==='GREEN'||/CLEAR IN TRACK SECTOR|TRACK CLEAR/.test(msg);
+      if(sec>0){if(isY)m.add(sec);else if(isC)m.delete(sec)}
+      else if(isC&&(scope==='TRACK'||/TRACK CLEAR/.test(msg)))m.clear();
+    }
+    testY.forEach(n=>m.add(n));
+    return m;
   }
   function info(num){
     const m=(state.DriverList||{})[num],f=fpDrv[num],ln=((state.TimingData||{}).Lines||{})[num]||{},fp=active==='fp';
@@ -1583,10 +1591,15 @@ const SPC={241:{k:'med',lbl:'MED',bg:'#e5383b',body:'#ffffff',roof:'#e5383b'},24
       path(0,n-1,1);ctx.strokeStyle='rgba(0,0,0,.55)';ctx.lineWidth=13*q;ctx.stroke();
       path(0,n-1,1);ctx.strokeStyle='#8f97a3';ctx.lineWidth=9*q;ctx.stroke();
       const st=ST[tStatus],pulse=.35+.35*Math.abs(Math.sin(now/260));
-      const over=(a,b,cl)=>{path(a,b,cl);ctx.strokeStyle=st.c;ctx.lineWidth=9*q;ctx.stroke();ctx.save();ctx.globalAlpha=pulse;ctx.lineWidth=15*q;ctx.stroke();ctx.restore()};
-      if(st&&st.r){
-        if(!st.sec)over(0,n-1,1);
-        else{const y=yellows();T.sec.forEach((a,i)=>{if(!y.has(i+1))return;let b=T.sec[i+1]!==undefined?T.sec[i+1]:T.sec[0];if(b<a)b+=n;over(a,b,0)})}
+      const over=(a,b,cl,col)=>{path(a,b,cl);ctx.strokeStyle=col;ctx.lineWidth=9*q;ctx.stroke();ctx.save();ctx.globalAlpha=pulse;ctx.lineWidth=15*q;ctx.stroke();ctx.restore()};
+      if(st&&st.r&&!st.sec)over(0,n-1,1,st.c);
+      if(tStatus!=='5'){
+        const y=yellows();
+        T.sec.forEach((s,i)=>{
+          if(!y.has(s.n))return;
+          let b=T.sec[(i+1)%T.sec.length].at;if(b<=s.at)b+=n;
+          over(s.at,b,0,'#eab308');
+        });
       }
       path(0,n-1,1);ctx.strokeStyle='rgba(255,255,255,.6)';ctx.lineWidth=Math.max(1,1.2*q);ctx.setLineDash([6*q,8*q]);ctx.stroke();ctx.setLineDash([]);
       if(n>3){const a=[SX[0],SY[0]],b=[SX[3],SY[3]];ctx.save();ctx.translate(a[0],a[1]);ctx.rotate(Math.atan2(b[1]-a[1],b[0]-a[0])+Math.PI/2);
@@ -1622,7 +1635,7 @@ const SPC={241:{k:'med',lbl:'MED',bg:'#e5383b',body:'#ffffff',roof:'#e5383b'},24
     }
     $('tvNeedle').style.transform=`rotate(${-(V.r-T.base)}deg)`;
   }
-  return{pushMain,pushFp,ensureCircuit,draw,resize};
+  return{pushMain,pushFp,ensureCircuit,draw,resize,testYellow};
 })();
 
 /* ============================================================

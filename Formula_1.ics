@@ -1,0 +1,4661 @@
+BEGIN:VCALENDAR
+PRODID:-//E-DIARY//E-DIARY 1.0//EN
+VERSION:2.0
+METHOD:PUBLISH
+X-WR-CALNAME:Formula 1
+X-Built-On-Cache-Miss:true
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Singapore
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271010T120000Z
+DTEND:20271010T140000Z
+SUMMARY:🏁 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784bb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDXP/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDYf/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDYn/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDYC/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDYM/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDYW/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDZ5/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDZg/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDZs/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDZB/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srF1g/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 1 (TBC)
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f55
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nThe date
+  and time of this event are to be confirmed.\n\nFollow on the go with F1 TV
+ \nhttps://cal.f1.com/f/2sn3yV/3QKrn\n\nVisit the Race Hub\nhttps://cal.f1.c
+ om/f/2sn3yW/3QKrn\n\nFree sign up to F1 Unlocked\nhttps://cal.f1.com/f/2sn3
+ yX/3QKrn\n\nDownload the Official F1 Race Programme App\nhttps://cal.f1.com
+ /f/2sn3yY/3QKrn\n\nWear your favourite teams colours with F1 store\nhttps:/
+ /cal.f1.com/f/2sn3yZ/3QKrn\n\nChoose where to watch a race with F1 Tickets\
+ nhttps://cal.f1.com/f/2sn3z1/3QKrn\n\nFollow us on Facebook\nhttps://cal.f1
+ .com/f/2sn3z2/3QKrn\n\nFollow us on X\nhttps://cal.f1.com/f/2sn3z3/3QKrn\n\
+ nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3z4/3QKrn\n\nFollow us on 
+ TikTok\nhttps://cal.f1.com/f/2sn3z5/3QKrn\n\nManage my ECAL\nhttps://cal.f1
+ .com/f/2sn3z8/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 2 (TBC)
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f56
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nThe date
+  and time of this event are to be confirmed.\n\nFollow on the go with F1 TV
+ \nhttps://cal.f1.com/f/2sn3z9/3QKrn\n\nVisit the Race Hub\nhttps://cal.f1.c
+ om/f/2sn3zb/3QKrn\n\nFree sign up to F1 Unlocked\nhttps://cal.f1.com/f/2sn3
+ zc/3QKrn\n\nDownload the Official F1 Race Programme App\nhttps://cal.f1.com
+ /f/2sn3zd/3QKrn\n\nWear your favourite teams colours with F1 store\nhttps:/
+ /cal.f1.com/f/2sn3zf/3QKrn\n\nChoose where to watch a race with F1 Tickets\
+ nhttps://cal.f1.com/f/2sn3zg/3QKrn\n\nFollow us on Facebook\nhttps://cal.f1
+ .com/f/2sn3zh/3QKrn\n\nFollow us on X\nhttps://cal.f1.com/f/2sn3zj/3QKrn\n\
+ nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3zk/3QKrn\n\nFollow us on 
+ TikTok\nhttps://cal.f1.com/f/2sn3zl/3QKrn\n\nManage my ECAL\nhttps://cal.f1
+ .com/f/2sn3zp/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 3 (TBC)
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f57
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nThe date
+  and time of this event are to be confirmed.\n\nFollow on the go with F1 TV
+ \nhttps://cal.f1.com/f/2sn3zq/3QKrn\n\nVisit the Race Hub\nhttps://cal.f1.c
+ om/f/2sn3zr/3QKrn\n\nFree sign up to F1 Unlocked\nhttps://cal.f1.com/f/2sn3
+ zs/3QKrn\n\nDownload the Official F1 Race Programme App\nhttps://cal.f1.com
+ /f/2sn3zt/3QKrn\n\nWear your favourite teams colours with F1 store\nhttps:/
+ /cal.f1.com/f/2sn3zv/3QKrn\n\nChoose where to watch a race with F1 Tickets\
+ nhttps://cal.f1.com/f/2sn3zw/3QKrn\n\nFollow us on Facebook\nhttps://cal.f1
+ .com/f/2sn3zx/3QKrn\n\nFollow us on X\nhttps://cal.f1.com/f/2sn3zy/3QKrn\n\
+ nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3zz/3QKrn\n\nFollow us on 
+ TikTok\nhttps://cal.f1.com/f/2sn3zB/3QKrn\n\nManage my ECAL\nhttps://cal.f1
+ .com/f/2sn3zF/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:🏎 FORMULA 1 ARAMCO PRE-SEASON TESTING 2027 - Practice 4 (TBC)
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f58
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nThe date
+  and time of this event are to be confirmed.\n\nFollow on the go with F1 TV
+ \nhttps://cal.f1.com/f/2sn3zG/3QKrn\n\nVisit the Race Hub\nhttps://cal.f1.c
+ om/f/2sn3zH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps://cal.f1.com/f/2sn3
+ zJ/3QKrn\n\nDownload the Official F1 Race Programme App\nhttps://cal.f1.com
+ /f/2sn3zK/3QKrn\n\nWear your favourite teams colours with F1 store\nhttps:/
+ /cal.f1.com/f/2sn3zL/3QKrn\n\nChoose where to watch a race with F1 Tickets\
+ nhttps://cal.f1.com/f/2sn3zM/3QKrn\n\nFollow us on Facebook\nhttps://cal.f1
+ .com/f/2sn3zN/3QKrn\n\nFollow us on X\nhttps://cal.f1.com/f/2sn3zP/3QKrn\n\
+ nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3zQ/3QKrn\n\nFollow us on 
+ TikTok\nhttps://cal.f1.com/f/2sn3zR/3QKrn\n\nManage my ECAL\nhttps://cal.f1
+ .com/f/2sn3zV/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270312T113000Z
+DTEND:20270312T123000Z
+SUMMARY:🏎 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa884a2d374a45
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFsh/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFsm/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFsq/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFst/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFsx/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFsF/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFsJ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFsM/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFsT/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFsZ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFtj/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270312T153000Z
+DTEND:20270312T161400Z
+SUMMARY:⏱️ FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Sprint Qualific
+ ation
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa884a2d374a46
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFtq/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFtG/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFtK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFtP/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFtT/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFtZ/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFv5/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFvb/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFvg/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFvl/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFvD/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270313T120000Z
+DTEND:20270313T130000Z
+SUMMARY:🏁 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFvK/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFvL/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFvP/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFvV/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFw1/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFw6/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFwb/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFwj/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFwm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFww/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFwQ/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270313T160000Z
+DTEND:20270313T170000Z
+SUMMARY:⏱️ FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFx3/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFx9/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFxk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFxq/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFxx/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFxG/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFxM/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFxT/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFy1/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFy6/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFyp/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Bahrain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270314T150000Z
+DTEND:20270314T170000Z
+SUMMARY:🏁 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFyy/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFyH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFyP/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFyX/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFz2/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFz7/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFzf/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFzl/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFzr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFzv/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFzS/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Australia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270404T050000Z
+DTEND:20270404T070000Z
+SUMMARY:🏁 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848e
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBYv/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBYD/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBYQ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBZ1/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBZ8/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBZh/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBZs/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBZC/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBZR/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBZZ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srC1y/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Saudi Arabia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270319T133000Z
+DTEND:20270319T143000Z
+SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc55947d2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srByP/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srByY/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBz7/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBzk/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBzw/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBzG/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBzQ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBzZ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBB8/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBBk/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBBR/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Saudi Arabia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270319T170000Z
+DTEND:20270319T180000Z
+SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378486
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBC6/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBCf/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBCn/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBCz/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBCL/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBCT/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBD3/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBDj/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBDm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBDy/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBF1/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Saudi Arabia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270320T133000Z
+DTEND:20270320T143000Z
+SUMMARY:🏎 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378487
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBFg/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBFn/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBFr/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBFy/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBFH/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBFQ/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBFT/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBFY/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBG4/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBGb/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBGJ/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Saudi Arabia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:⏱️ FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378488
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBGV/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBH4/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBH9/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBHj/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBHq/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBHz/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBHJ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBHQ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBJ8/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBJg/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBK9/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Saudi Arabia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:🏁 FORMULA 1 STC SAUDI ARABIAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378489
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBKs/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBKF/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBKR/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBL3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBLd/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBLq/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBLx/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBLJ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBLR/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBM2/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBMw/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Australia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+SUMMARY:🏎 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Practic
+ e 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBML/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBMT/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBN6/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBNg/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBNq/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBNB/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBNL/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBNV/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBP3/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBPd/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBPM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Australia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270402T053000Z
+DTEND:20270402T061400Z
+SUMMARY:⏱️ FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Sprin
+ t Qualification
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848b
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBQ3/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBQc/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBQm/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBQv/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBQB/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBQL/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBQW/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBR6/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBRc/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBRk/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBRP/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Australia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270403T010000Z
+DTEND:20270403T020000Z
+SUMMARY:🏁 FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Sprint 
+ Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBS8/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBSh/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBSs/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBSF/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBSW/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBT3/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBTf/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBTs/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBTy/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBTK/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBVC/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Australia
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270403T050000Z
+DTEND:20270403T060000Z
+SUMMARY:⏱️ FORMULA 1 MOËT & CHANDON AUSTRALIAN GRAND PRIX 2027 - Quali
+ fying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srBVR/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srBW2/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srBWd/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srBWp/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srBWy/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srBWL/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srBWS/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srBX2/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srBXr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srBXF/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srBYj/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Japan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270409T023000Z
+DTEND:20270409T033000Z
+SUMMARY:🏎 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437848f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srC1N/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srC1W/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srC24/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srC2h/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srC2v/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srC2C/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srC2N/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srC31/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srC3c/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srC3L/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srC4y/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Japan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270409T063000Z
+DTEND:20270409T071400Z
+SUMMARY:⏱️ FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Sprint Qualifica
+ tion
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378490
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srC4L/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srC4S/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srC54/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srC5f/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srC5s/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srC5z/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srC5L/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srC5T/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srC6j/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srC6t/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srC6X/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Japan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270410T020000Z
+DTEND:20270410T030000Z
+SUMMARY:🏁 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378491
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srC7c/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srC7k/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srC7v/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srC7C/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srC7P/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srC7Z/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srC87/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srC8h/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srC8r/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srC8y/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srC9b/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Japan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270410T060000Z
+DTEND:20270410T070000Z
+SUMMARY:⏱️ FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378492
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srC9v/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srC9H/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srC9R/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCb3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCbb/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCbm/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCbw/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCbG/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCbS/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCc4/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCcH/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:China
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270417T043000Z
+DTEND:20270417T053000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5b
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Br/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Bs/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Bt/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3Bv/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3Bw/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3Bx/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3By/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3Bz/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3BB/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3BC/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3BG/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Japan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270411T060000Z
+DTEND:20270411T080000Z
+SUMMARY:🏁 FORMULA 1 LENOVO JAPANESE GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378493
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCcZ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCd9/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCdm/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCdB/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCdG/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCdR/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCf9/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCfd/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCft/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCfF/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCgn/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:China
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270416T053000Z
+DTEND:20270416T063000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f59
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3zW/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3zX/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3zY/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3zZ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3B1/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3B2/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3B3/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3B4/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3B5/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3B6/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3B9/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:China
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270416T090000Z
+DTEND:20270416T100000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Bb/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Bc/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Bd/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3Bf/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3Bg/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3Bh/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3Bj/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3Bk/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3Bl/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3Bm/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Bq/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:China
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270417T080000Z
+DTEND:20270417T090000Z
+SUMMARY:⏱️ FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3BH/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3BJ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3BK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3BL/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3BM/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3BN/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3BP/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3BQ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3BR/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3BS/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3BW/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:China
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270418T070000Z
+DTEND:20270418T090000Z
+SUMMARY:🏁 FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFDF/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFDN/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFDT/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFF1/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFF8/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFFf/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFFm/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFFv/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFFz/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFFJ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFGd/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270430T173000Z
+DTEND:20270430T183000Z
+SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFGp/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFGw/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFGD/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFGM/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFGS/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFH1/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFH6/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFHf/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFHp/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFHv/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFHY/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270430T210000Z
+DTEND:20270430T220000Z
+SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFJc/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFJl/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFJs/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFJv/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFJD/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFJM/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFJR/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFK1/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFK8/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFKh/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFKM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270501T163000Z
+DTEND:20270501T173000Z
+SUMMARY:🏎 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFKW/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFL4/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFL9/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFLh/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFLq/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFLx/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFLH/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFLQ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFLW/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFM5/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFMq/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270501T200000Z
+DTEND:20270501T210000Z
+SUMMARY:⏱️ FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFMD/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFMJ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFMS/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFN2/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFN9/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFNl/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFNr/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFNz/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFNJ/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFNR/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFPd/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270502T200000Z
+DTEND:20270502T220000Z
+SUMMARY:🏁 FORMULA 1 HARD ROCK MIAMI GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFBr/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFBy/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFBH/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFBP/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFBV/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFC2/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFCg/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFCm/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFCs/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFCx/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFCW/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Canada
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270521T203000Z
+DTEND:20270521T211400Z
+SUMMARY:⏱️ FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Sprint Qualificati
+ on
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378495
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCmR/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCmW/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCmY/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCn4/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCnc/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCnl/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCnr/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCnx/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCnF/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCnP/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCph/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Canada
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270521T163000Z
+DTEND:20270521T173000Z
+SUMMARY:🏎 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378494
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCkD/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCkM/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCkT/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCl4/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCld/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srClp/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srClB/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srClM/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srClX/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCm5/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCmH/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Canada
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270522T160000Z
+DTEND:20270522T170000Z
+SUMMARY:🏁 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378496
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCpv/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCpH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCpN/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCpW/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCq3/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCq9/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCqk/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCqq/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCqz/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCqH/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCr6/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Canada
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270522T200000Z
+DTEND:20270522T210000Z
+SUMMARY:⏱️ FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378497
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCrd/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCrm/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCrw/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCrD/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCrM/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCrT/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCs2/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCsb/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCsk/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCsr/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCsS/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Canada
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270523T190000Z
+DTEND:20270523T210000Z
+SUMMARY:🏁 FORMULA 1 AWS GRAND PRIX DU CANADA 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378498
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCt3/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCtb/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCtk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCts/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCty/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCtG/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCtM/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCtT/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCtZ/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCv6/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCvx/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Monaco
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270604T103000Z
+DTEND:20270604T113000Z
+SUMMARY:🏎 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc4378499
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCvK/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCvN/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCvV/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCvY/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCw3/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCw9/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCwf/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCwm/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCwr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCwv/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCwS/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Monaco
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270604T143000Z
+DTEND:20270604T151400Z
+SUMMARY:⏱️ FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Sprint Q
+ ualification
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849a
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCx4/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCxb/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCxf/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCxk/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCxB/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCxG/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCxM/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCxS/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCxY/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCy4/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCys/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Monaco
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270605T100000Z
+DTEND:20270605T110000Z
+SUMMARY:🏁 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Sprint Rac
+ e
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849b
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCyB/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCyH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCyN/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCz5/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCzc/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCzj/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCzp/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCzw/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCzC/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCzJ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCB4/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Monaco
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270605T140000Z
+DTEND:20270605T150000Z
+SUMMARY:⏱️ FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Qualifyi
+ ng
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849c
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCBd/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCBl/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCBr/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCBz/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCBJ/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCBR/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCBW/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCC2/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCCb/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCCl/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCCH/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Monaco
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270606T130000Z
+DTEND:20270606T150000Z
+SUMMARY:🏁 FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCCN/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCCR/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCCV/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCCZ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCD6/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCD8/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCDc/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCDj/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCDn/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCDr/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCDN/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Portugal
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270618T123000Z
+DTEND:20270618T133000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Practi
+ ce 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849e
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCDW/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCF1/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCF5/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCFb/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCFg/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCFl/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCFr/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCFy/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCFD/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCFJ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCG2/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Portugal
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270618T160000Z
+DTEND:20270618T170000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Practi
+ ce 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc437849f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCGb/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCGj/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCGq/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCGy/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCGD/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCGK/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCGR/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCGX/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCH3/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCH7/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCHq/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Portugal
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270619T113000Z
+DTEND:20270619T123000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Practi
+ ce 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCHy/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCHF/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCHL/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCHR/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCHX/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCJ5/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCJ7/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCJf/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCJk/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCJr/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCJN/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Portugal
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270619T150000Z
+DTEND:20270619T160000Z
+SUMMARY:⏱️ FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Qual
+ ifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCJT/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCK2/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCK7/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCKg/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCKh/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCKp/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCKt/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCKy/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCKF/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCKL/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCLb/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Portugal
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270620T140000Z
+DTEND:20270620T160000Z
+SUMMARY:🏁 FORMULA 1 MSC CRUISES GRANDE PRÉMIO DE PORTUGAL 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCLm/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCLx/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCLF/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCLQ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCLX/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCM5/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCMf/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCMm/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCMx/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCMK/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCNm/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Kingdom
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270702T113000Z
+DTEND:20270702T123000Z
+SUMMARY:🏎 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5d
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3BX/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3BY/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3BZ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3C1/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3C2/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3C3/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3C4/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3C5/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3C6/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3C7/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Cb/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Kingdom
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270702T153000Z
+DTEND:20270702T161400Z
+SUMMARY:⏱️ FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Sprint Qualifi
+ cation
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907b9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFPH/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFPP/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFPY/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFQ4/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFQd/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFQm/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFQw/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFQF/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFQS/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFR7/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFRp/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Kingdom
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270703T110000Z
+DTEND:20270703T120000Z
+SUMMARY:🏁 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907ba
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFRw/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFRz/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFRH/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFRM/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFRV/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFS1/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFS6/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFSc/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFSl/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFSr/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFSL/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Kingdom
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270703T150000Z
+DTEND:20270703T160000Z
+SUMMARY:⏱️ FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907bb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFSY/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFT5/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFTd/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFTk/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFTp/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFTv/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFTz/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFTG/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFTP/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFTV/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFVg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Kingdom
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270704T140000Z
+DTEND:20270704T160000Z
+SUMMARY:🏁 FORMULA 1 TAG HEUER BRITISH GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907bc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFVq/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFVt/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFVz/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFVH/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFVN/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFVV/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFW1/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFW7/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFWp/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFWx/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFWS/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Austria
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270709T113000Z
+DTEND:20270709T123000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907bd
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFWZ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFX5/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFXb/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFXj/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFXm/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFXt/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFXz/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFXH/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFXN/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFXT/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snFYg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Austria
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270709T150000Z
+DTEND:20270709T160000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907be
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snFYx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snFYH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snFYS/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snFYY/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snFZ7/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snFZd/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snFZm/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snFZv/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snFZC/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snFZM/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG18/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Austria
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270710T103000Z
+DTEND:20270710T113000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907bf
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG1d/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG1l/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG1p/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG1t/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG1x/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG1D/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG1L/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG1N/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG1V/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG22/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG2q/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Austria
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270710T140000Z
+DTEND:20270710T150000Z
+SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Qualifyin
+ g
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG2x/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG2F/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG2L/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG2P/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG2V/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG31/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG37/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG3d/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG3h/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG3n/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG3K/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Austria
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS AUSTRIAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG3R/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG3Z/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG47/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG4f/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG4l/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG4t/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG4z/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG4G/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG4P/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG4W/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG5n/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Belgium
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270723T113000Z
+DTEND:20270723T123000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCQV/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCR5/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCRb/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCRh/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCRr/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCRw/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCRF/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCRM/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCRS/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCRY/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCSq/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Belgium
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270723T150000Z
+DTEND:20270723T160000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCSB/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCSJ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCSS/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCT4/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCTc/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCTn/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCTw/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCTF/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCTP/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCTZ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCVx/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Belgium
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270724T103000Z
+DTEND:20270724T113000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCVH/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCVP/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCVX/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCW7/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCWj/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCWp/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCWz/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCWM/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCWT/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCX3/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCXB/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Belgium
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270724T140000Z
+DTEND:20270724T150000Z
+SUMMARY:⏱️ FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srCXN/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srCXT/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srCY6/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srCYf/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srCYp/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srCYz/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srCYJ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srCYS/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srCZ2/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srCZg/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srCZY/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Belgium
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270725T130000Z
+DTEND:20270725T150000Z
+SUMMARY:🏁 FORMULA 1 MSC CRUISES BELGIAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srD17/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srD1g/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srD1m/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srD1t/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srD1C/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srD1M/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srD1X/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srD25/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srD2d/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srD2l/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srD2T/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Hungary
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270730T113000Z
+DTEND:20270730T123000Z
+SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srD32/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srD39/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srD3j/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srD3q/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srD3z/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srD3H/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srD3S/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srD42/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srD4c/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srD4m/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srD4R/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Hungary
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270730T150000Z
+DTEND:20270730T160000Z
+SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784a9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srD54/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srD5d/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srD5m/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srD5Q/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srD5Z/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srD66/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srD6m/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srD6t/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srD6J/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srD6R/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srD7s/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Hungary
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270731T103000Z
+DTEND:20270731T113000Z
+SUMMARY:🏎 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784aa
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srD7H/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srD7P/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srD7Z/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srD86/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srD8j/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srD8t/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srD8K/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srD8S/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srD8Z/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srD9b/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srD9K/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Hungary
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270731T140000Z
+DTEND:20270731T150000Z
+SUMMARY:⏱️ FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ab
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srD9X/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDb7/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDbk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDbs/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDbC/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDbN/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDbY/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDc8/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDcm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDcv/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDd7/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Hungary
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270801T130000Z
+DTEND:20270801T150000Z
+SUMMARY:🏁 FORMULA 1 ARAMCO HUNGARIAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ac
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDdp/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDdy/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDdK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDdW/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDf5/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDfg/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDfq/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDfC/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDfM/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDfW/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDgp/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Italy
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270903T103000Z
+DTEND:20270903T113000Z
+SUMMARY:🏎 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ad
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDgy/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDgK/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDgW/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDh6/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDhk/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDhv/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDhF/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDhN/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDj1/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDj9/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDjJ/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Italy
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270903T143000Z
+DTEND:20270903T151400Z
+SUMMARY:⏱️ FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Sprint Qualifi
+ cation
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ae
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDjZ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDk6/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDkg/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDkm/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDkt/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDkC/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDkK/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDkT/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDl4/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDlc/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDlH/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Italy
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270904T100000Z
+DTEND:20270904T110000Z
+SUMMARY:🏁 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784af
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDlY/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDm7/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDmk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDmt/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDmB/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDmK/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDmW/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDn4/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDnb/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDnm/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDnL/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Italy
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270904T140000Z
+DTEND:20270904T150000Z
+SUMMARY:⏱️ FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDp9/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDpd/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDpn/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDpy/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDpJ/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDpR/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDpZ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDq6/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDqf/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDqs/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDr5/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Italy
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270905T130000Z
+DTEND:20270905T150000Z
+SUMMARY:🏁 FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDrf/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDrq/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDrx/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDrH/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDrS/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDs2/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDsb/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDsm/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDst/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDsH/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDtb/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Spain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270910T113000Z
+DTEND:20270910T123000Z
+SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5e
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Cc/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Cd/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Cf/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3Cg/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3Ch/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3Cj/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3Ck/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3Cl/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3Cm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3Cn/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Cr/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Spain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270910T150000Z
+DTEND:20270910T160000Z
+SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f5f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Ct/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Cw/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Cy/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3Cz/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3CB/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3CC/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3CD/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3CF/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3CG/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3CH/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3CL/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Spain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270911T103000Z
+DTEND:20270911T113000Z
+SUMMARY:🏎 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f60
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3CM/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3CN/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3CP/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3CQ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3CR/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3CS/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3CT/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3CV/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3CW/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3CX/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3D1/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Spain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270911T140000Z
+DTEND:20270911T150000Z
+SUMMARY:⏱️ FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f61
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3D2/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3D3/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3D4/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3D5/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3D6/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3D7/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3D8/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3D9/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3Db/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3Dc/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Dg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Spain
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+SUMMARY:🏁 FORMULA 1 LENOVO GRAN PREMIO DE ESPAÑA  2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG61/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG65/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG6c/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG6k/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG6n/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG6v/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG6y/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG6H/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG6Q/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG6W/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG7m/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Azerbaijan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270924T083000Z
+DTEND:20270924T093000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice 
+ 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG7v/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG7B/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG7H/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG7P/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG7V/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG82/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG86/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG8b/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG8g/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG8m/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snG8K/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Azerbaijan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270924T120000Z
+DTEND:20270924T130000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice 
+ 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snG8S/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snG8Y/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snG96/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snG9d/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snG9h/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snG9p/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snG9w/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snG9D/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snG9L/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snG9S/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snGbk/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Azerbaijan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270925T083000Z
+DTEND:20270925T093000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Practice 
+ 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snGby/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snGbL/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snGbY/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snGc7/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snGcf/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snGcp/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snGcx/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snGcH/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snGcT/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snGd4/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snGdt/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Azerbaijan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270925T120000Z
+DTEND:20270925T130000Z
+SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Qualify
+ ing
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snGdJ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snGdP/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snGdZ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snGf7/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snGfk/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snGfs/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snGfx/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snGfL/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snGfT/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snGg3/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snGgv/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Azerbaijan
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20270926T110000Z
+DTEND:20270926T130000Z
+SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snGgJ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snGgQ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snGh1/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snGh8/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snGhg/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snGhp/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snGhy/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snGhK/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snGhP/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snGhV/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snGjn/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Turkey
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271001T103000Z
+DTEND:20271001T113000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDxG/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDxM/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDxV/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDy3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDy9/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDyf/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDyp/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDyy/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDyF/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDyP/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDzD/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Turkey
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271001T140000Z
+DTEND:20271001T150000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDzQ/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDzZ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDB7/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDBg/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDBn/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDBB/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDBJ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDBT/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDC3/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDCf/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDCN/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Turkey
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271002T093000Z
+DTEND:20271002T103000Z
+SUMMARY:🏎 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDD1/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDDc/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDDp/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDDx/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDDJ/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDDS/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDF3/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDFh/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDFv/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDFG/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDGk/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Turkey
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271002T130000Z
+DTEND:20271002T140000Z
+SUMMARY:⏱️ FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDGx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDGH/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDGV/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDH3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDHd/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDHr/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDHC/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDHL/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDHT/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDJ4/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDJz/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Turkey
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271003T120000Z
+DTEND:20271003T140000Z
+SUMMARY:🏁 FORMULA 1 MSC CRUISES TURKISH GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDJN/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDJX/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDK8/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDKk/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDKw/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDKG/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDKT/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDL3/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDLg/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDLp/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDM2/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Singapore
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271008T093000Z
+DTEND:20271008T103000Z
+SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Pract
+ ice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDMd/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDMn/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDMz/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDMM/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDN4/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDNf/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDNq/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDNy/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDNF/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDNQ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDPh/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Singapore
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271008T130000Z
+DTEND:20271008T140000Z
+SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Pract
+ ice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDPt/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDPC/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDPK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDPQ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDPX/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDQ5/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDQf/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDQl/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDQv/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDQG/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDRf/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Singapore
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271009T093000Z
+DTEND:20271009T103000Z
+SUMMARY:🏎 FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Pract
+ ice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784b9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDRy/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDRJ/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDRR/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDS3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDSc/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDSq/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDSy/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDSL/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDSX/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDT7/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDTN/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Singapore
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271009T130000Z
+DTEND:20271009T140000Z
+SUMMARY:⏱️ FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2027 - Qua
+ lifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ba
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srDV1/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srDV9/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srDVl/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srDVv/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srDVG/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srDVR/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srDW4/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srDWb/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srDWm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srDWy/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srDX7/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271022T173000Z
+DTEND:20271022T183000Z
+SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784bc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srF1v/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srF1B/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srF1L/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srF1V/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srF26/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srF2h/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srF2q/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srF2C/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srF2K/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srF2R/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srF3p/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271022T210000Z
+DTEND:20271022T220000Z
+SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784bd
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srF3y/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srF3J/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srF3R/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srF41/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srF49/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srF4j/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srF4t/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srF4B/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srF4M/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srF4X/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srF5r/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271023T173000Z
+DTEND:20271023T183000Z
+SUMMARY:🏎 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784be
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srF5J/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srF5S/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srF62/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srF6c/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srF6n/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srF6y/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srF6K/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srF6S/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srF7j/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srF7t/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srF7W/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271023T210000Z
+DTEND:20271023T220000Z
+SUMMARY:⏱️ FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784bf
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srF86/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srF8d/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srF8l/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srF8s/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srF8B/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srF8K/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srF8V/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srF94/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srF9b/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srF9k/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFb2/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271024T200000Z
+DTEND:20271024T220000Z
+SUMMARY:🏁 FORMULA 1 PIRELLI UNITED STATES GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c0
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFbx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFbG/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFbR/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFbY/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFc6/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFcf/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFcr/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFcC/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFcL/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFcS/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFdn/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Mexico
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271029T173000Z
+DTEND:20271029T183000Z
+SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice 
+ 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f62
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Dh/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Dj/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Dk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3Dl/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3Dm/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3Dn/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3Dp/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3Dq/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3Dr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3Ds/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Dw/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Mexico
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271029T210000Z
+DTEND:20271029T220000Z
+SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice 
+ 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f63
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3Dx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3Dy/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3Dz/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3DB/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3DC/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3DD/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3DF/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3DG/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3DH/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3DJ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3DM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Mexico
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271030T173000Z
+DTEND:20271030T183000Z
+SUMMARY:🏎 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Practice 
+ 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f64
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3DN/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3DP/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3DQ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3DR/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3DS/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3DT/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3DV/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3DW/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3DX/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3DY/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3F2/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Mexico
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271030T210000Z
+DTEND:20271030T220000Z
+SUMMARY:⏱️ FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Qualify
+ ing
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad267654aa884a2d373f65
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2sn3F3/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2sn3F4/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2sn3F5/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2sn3F6/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2sn3F7/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2sn3F8/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2sn3F9/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2sn3Fb/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2sn3Fc/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2sn3Fd/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2sn3Fh/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Mexico
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271031T200000Z
+DTEND:20271031T220000Z
+SUMMARY:🏁 FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad34fb54aa8848aa1907c8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snGkC/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snGkM/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snGkT/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snGl3/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snGlc/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snGlk/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snGlt/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snGlD/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snGlL/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snGlS/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snGmj/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Brazil
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271105T143000Z
+DTEND:20271105T153000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Practic
+ e 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad42a454aa8848aa190a75
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snXS2/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snXS3/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snXS4/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snXS5/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snXS6/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snXS7/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snXS8/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snXS9/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snXSb/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snXSc/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snXSg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Brazil
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271105T183000Z
+DTEND:20271105T191400Z
+SUMMARY:⏱️ FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Sprin
+ t Qualification
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad42a454aa8848aa190a76
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snXSh/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snXSj/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snXSk/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snXSl/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snXSm/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snXSn/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snXSp/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snXSq/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snXSr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snXSs/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snXSw/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Brazil
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271106T140000Z
+DTEND:20271106T150000Z
+SUMMARY:🏁 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Sprint 
+ Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad42a454aa8848aa190a77
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snXSx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snXSy/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snXSz/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snXSB/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snXSC/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snXSD/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snXSF/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snXSG/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snXSH/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snXSJ/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snXSM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Brazil
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271106T180000Z
+DTEND:20271106T190000Z
+SUMMARY:⏱️ FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Quali
+ fying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad42a454aa8848aa190a78
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snXSN/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snXSP/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snXSQ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snXSR/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snXSS/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snXST/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snXSV/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snXSW/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snXSX/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snXSY/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snXT2/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Brazil
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271107T170000Z
+DTEND:20271107T190000Z
+SUMMARY:🏁 FORMULA 1 HEINEKEN GRANDE PRÊMIO DE SÃO PAULO 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6aad42a454aa8848aa190a79
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2snXT3/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2snXT4/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2snXT5/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2snXT6/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2snXT7/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2snXT8/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2snXT9/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2snXTb/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2snXTc/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2snXTd/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2snXTh/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271119T003000Z
+DTEND:20271119T013000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c1
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFhx/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFhF/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFhK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFhS/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFhX/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFj4/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFjb/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFjj/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFjp/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFjw/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFjM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271119T040000Z
+DTEND:20271119T050000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 2
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c2
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFjW/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFk7/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFkh/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFkq/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFkz/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFkJ/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFkS/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFl4/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFlf/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFlr/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFlY/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271120T003000Z
+DTEND:20271120T013000Z
+SUMMARY:🏎 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Practice 3
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c3
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFm9/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFmk/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFmv/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFmB/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFmL/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFmS/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFn2/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFnd/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFnr/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFnz/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFp6/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271120T040000Z
+DTEND:20271120T050000Z
+SUMMARY:⏱️ FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c4
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFpk/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFpv/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFpH/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFpQ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFpY/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFq5/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFqh/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFqp/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFqz/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFqL/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFrg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United States
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271121T040000Z
+DTEND:20271121T060000Z
+SUMMARY:🏁 FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c5
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFry/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFrL/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFrW/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFs7/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFsj/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFsv/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFsH/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFsS/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFsZ/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFt9/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFtJ/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Qatar
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271203T133000Z
+DTEND:20271203T143000Z
+SUMMARY:🏎 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Practice 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c6
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFtV/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFv3/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFv7/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFvj/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFvn/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFvv/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFvD/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFvN/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFvS/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFw1/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFwD/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Qatar
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271203T173000Z
+DTEND:20271203T181400Z
+SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Sprint Quali
+ fication
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c7
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFwP/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFwY/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFx5/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFxf/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFxn/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFxv/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFxJ/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFxS/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFxZ/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFy7/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFyM/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Qatar
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271204T140000Z
+DTEND:20271204T150000Z
+SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Sprint Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c8
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFyY/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFz7/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFzh/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFzt/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFzG/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFzQ/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFB2/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFB9/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFBm/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFBx/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFC1/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Qatar
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271204T180000Z
+DTEND:20271204T190000Z
+SUMMARY:⏱️ FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Qualifying
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784c9
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFCf/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFCp/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFCw/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFCJ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFCS/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFD2/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFDd/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFDr/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFDz/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFDL/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFFk/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:Qatar
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271205T160000Z
+DTEND:20271205T180000Z
+SUMMARY:🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ca
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFFB/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFFG/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFFQ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFFW/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFG6/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFGf/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFGl/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFGv/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFGD/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFGP/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFHg/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Arab Emirates
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271210T093000Z
+DTEND:20271210T103000Z
+SUMMARY:🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Practice 
+ 1
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784cb
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFHq/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFHz/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFHJ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFHS/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFJ2/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFJ9/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFJk/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFJs/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFJB/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFJN/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFKk/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Arab Emirates
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271210T133000Z
+DTEND:20271210T141400Z
+SUMMARY:⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Sprint 
+ Qualification
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784cc
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFKz/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFKK/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFKW/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFL6/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFLj/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFLs/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFLF/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFLQ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFM1/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFM9/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFMK/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Arab Emirates
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271211T100000Z
+DTEND:20271211T110000Z
+SUMMARY:🏁 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Sprint Ra
+ ce
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784cd
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFN1/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFN7/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFNg/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFNn/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFNw/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFNC/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFNK/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFNQ/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFNW/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFP3/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFPn/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Arab Emirates
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271211T140000Z
+DTEND:20271211T150000Z
+SUMMARY:⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Qualify
+ ing
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784ce
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFPw/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFPC/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFPJ/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFPQ/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFPW/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFQ5/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFQd/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFQm/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFQv/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFQB/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFRf/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:United Arab Emirates
+X-ECAL-SCHEDULE:63ed7a734c410f0cda7c105b
+DTSTART:20271212T130000Z
+DTEND:20271212T150000Z
+SUMMARY:🏁 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2027 - Race
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6ab1372154aa884dc43784cf
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Follow all the action on F1 TV and F1.com. \n\nUnlock the insid
+ e world of F1 by signing up to F1 Unlocked at F1.com/F1Unlocked\n\nFollow o
+ n the go with F1 TV\nhttps://cal.f1.com/f/2srFRr/3QKrn\n\nVisit the Race Hu
+ b\nhttps://cal.f1.com/f/2srFRB/3QKrn\n\nFree sign up to F1 Unlocked\nhttps:
+ //cal.f1.com/f/2srFRK/3QKrn\n\nDownload the Official F1 Race Programme App\
+ nhttps://cal.f1.com/f/2srFRV/3QKrn\n\nWear your favourite teams colours wit
+ h F1 store\nhttps://cal.f1.com/f/2srFS4/3QKrn\n\nChoose where to watch a ra
+ ce with F1 Tickets\nhttps://cal.f1.com/f/2srFSd/3QKrn\n\nFollow us on Faceb
+ ook\nhttps://cal.f1.com/f/2srFSm/3QKrn\n\nFollow us on X\nhttps://cal.f1.co
+ m/f/2srFSt/3QKrn\n\nFollow us on Instagram\nhttps://cal.f1.com/f/2srFSD/3QK
+ rn\n\nFollow us on TikTok\nhttps://cal.f1.com/f/2srFSM/3QKrn\n\nManage my E
+ CAL\nhttps://cal.f1.com/f/2srFTf/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+LAST-MODIFIED:20261222T153845Z
+DTSTAMP:20261222T153845Z
+LOCATION:
+X-ECAL-SCHEDULE:6b2a996869dcce00020d1202
+DTSTART:20261222T155300Z
+DTEND:20261222T160800Z
+SUMMARY:Formula 1 in your calendar!
+TRANSP:TRANSPARENT
+SEQUENCE:0
+UID:6b2a99683e76fb0002119b5f
+PRIORITY:5
+X-MICROSOFT-CDO-IMPORTANCE:1
+CLASS:PUBLIC
+DESCRIPTION:Stay up to speed with the latest information from Formula 1.\n\
+ nNew season schedule releases\, updates and any changes to race dates\, tim
+ es and details will be made automatically – you don’t have to do anythi
+ ng.\n\nManage my ECAL\nhttps://cal.f1.com/f/2z6qgB/3QKrn\n\n
+BEGIN:VALARM
+TRIGGER:-PT1M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR

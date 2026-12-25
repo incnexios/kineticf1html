@@ -12,45 +12,104 @@
   canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999';
   document.body.appendChild(canvas);
   const ctx = canvas.getContext('2d');
-  let w, h, pile;
+  let w, h;
 
   function resize() {
     w = canvas.width = innerWidth;
     h = canvas.height = innerHeight;
-    pile = new Array(Math.ceil(w / 6)).fill(0);
   }
   addEventListener('resize', resize);
   resize();
 
-  // Move the mouse or finger along the bottom to clear the snow
+  const STEP = 6, MAX = 14;
+  const piles = new Map(); // element -> snow heights along its top edge
+  const ball = { x: 0, y: 0, vy: 0, r: 11, held: false, ready: false };
+
+  function surfaces() {
+    return [...document.querySelectorAll('[data-snow]')].map(el => {
+      const box = el.getBoundingClientRect();
+      const n = Math.max(2, Math.ceil(box.width / STEP) + 1);
+      let pile = piles.get(el);
+      if (!pile || pile.length !== n) {
+        pile = Array.from({ length: n }, () => 4 + Math.random() * 2);
+        piles.set(el, pile);
+      }
+      return { box, pile };
+    }).filter(s => s.box.width > 0);
+  }
+
+  // Sweep snow off with the pointer; drag the snowball around
+  addEventListener('pointerdown', e => {
+    if (Math.hypot(e.clientX - ball.x, e.clientY - ball.y) < ball.r + 8) {
+      ball.held = true;
+      e.preventDefault();
+    }
+  });
+  addEventListener('pointerup', () => ball.held = false);
+  addEventListener('pointercancel', () => ball.held = false);
   addEventListener('pointermove', e => {
-    if (e.clientY < h - 60) return;
-    const c = Math.floor(e.clientX / 6);
-    for (let i = c - 6; i <= c + 6; i++) if (i >= 0 && i < pile.length) pile[i] = 0;
+    if (ball.held) { ball.x = e.clientX; ball.y = e.clientY; ball.vy = 0; return; }
+    for (const { box, pile } of surfaces()) {
+      if (Math.abs(e.clientY - box.top) > 25) continue;
+      const c = Math.round((e.clientX - box.left) / STEP);
+      for (let i = c - 3; i <= c + 3; i++) if (i >= 0 && i < pile.length) pile[i] = 0;
+    }
   });
 
-  const flakes = Array.from({ length: Math.min(150, innerWidth / 8) }, () => ({
+  const flakes = Array.from({ length: Math.min(100, innerWidth / 12) }, () => ({
     x: Math.random() * innerWidth, y: Math.random() * innerHeight,
-    r: 1 + Math.random() * 2.5, p: Math.random() * 6
+    r: 0.8 + Math.random() * 1.7, p: Math.random() * 6
   }));
   let sparks = [], nextBurst = 0, last = 0;
 
   function snow(dt, t) {
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = 'rgba(200,225,255,.9)'; // pale blue shows on light and dark
+    ctx.fillStyle = '#e8eef5';
+    const list = surfaces();
+
     for (const f of flakes) {
+      const before = f.y;
       f.y += f.r * 0.5 * dt;
-      f.x += Math.sin(t / 1000 + f.p) * 0.4 * dt;
-      const c = Math.floor(f.x / 6);
-      if (f.y >= h - (pile[c] || 0)) {
-        if (c >= 0 && c < pile.length) pile[c] = Math.min(30, pile[c] + f.r * 0.6);
-        f.y = -5; f.x = Math.random() * w;
+      f.x += Math.sin(t / 1000 + f.p) * 0.3 * dt;
+      let landed = f.y > h;
+      for (const { box, pile } of list) {
+        const i = Math.round((f.x - box.left) / STEP);
+        if (i < 0 || i >= pile.length) continue;
+        const top = box.top - pile[i];
+        if (before < top && f.y >= top) {
+          for (let k = i - 2; k <= i + 2; k++)
+            if (k >= 0 && k < pile.length) pile[k] = Math.min(MAX, pile[k] + 0.5);
+          landed = true;
+        }
       }
+      if (landed) { f.y = -5; f.x = Math.random() * w; }
       ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 7); ctx.fill();
     }
-    ctx.beginPath(); ctx.moveTo(0, h);
-    pile.forEach((v, i) => ctx.lineTo(i * 6, h - v));
-    ctx.lineTo(w, h); ctx.fill();
+
+    for (const { box, pile } of list) {
+      ctx.beginPath();
+      ctx.moveTo(box.left, box.top + 4);
+      pile.forEach((v, i) => ctx.lineTo(box.left + Math.min(box.width, i * STEP), box.top - v));
+      ctx.lineTo(box.right, box.top + 4);
+      ctx.fill();
+    }
+
+    if (!list.length) return;
+    const first = list[0].box;
+    if (!ball.ready) Object.assign(ball, { x: first.left + first.width * 0.15, y: first.top - 20, ready: true });
+    if (!ball.held) {
+      const before = ball.y + ball.r;
+      ball.vy += 0.4 * dt;
+      ball.y += ball.vy * dt;
+      for (const { box } of list) {
+        const floor = box.top - 3;
+        if (ball.x > box.left && ball.x < box.right && before <= floor + 1 && ball.y + ball.r >= floor) {
+          ball.y = floor - ball.r; ball.vy = 0;
+        }
+      }
+      if (ball.y > h + 40) ball.ready = false; // fell off: bring it back
+    }
+    ctx.beginPath(); ctx.arc(ball.x, ball.y, ball.r, 0, 7); ctx.fill();
   }
 
   function fireworks(dt, t) {

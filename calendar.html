@@ -413,6 +413,142 @@
   </div>
 
 <script>
+/* 2027 schedule: Jolpica when it has the calendar, Formula_1.ics until then.
+   Returns the same shape as Jolpica's JSON. */
+(function () {
+  "use strict";
+  const SEASON = 2027;
+  const API = "https://api.jolpi.ca/ergast/f1/";
+  const ICS_URL = "Formula_1.ics";
+
+  // [text in event name, circuitId, circuit name, locality, country, Wikipedia page]
+  const CIRCUITS = [
+    ["BAHRAIN","bahrain","Bahrain International Circuit","Sakhir","Bahrain","Bahrain_International_Circuit"],
+    ["SAUDI","jeddah","Jeddah Corniche Circuit","Jeddah","Saudi Arabia","Jeddah_Corniche_Circuit"],
+    ["AUSTRALIAN","albert_park","Albert Park Grand Prix Circuit","Melbourne","Australia","Albert_Park_Circuit"],
+    ["JAPANESE","suzuka","Suzuka Circuit","Suzuka","Japan","Suzuka_International_Racing_Course"],
+    ["CHINESE","shanghai","Shanghai International Circuit","Shanghai","China","Shanghai_International_Circuit"],
+    ["MIAMI","miami","Miami International Autodrome","Miami","USA","Miami_International_Autodrome"],
+    ["CANADA","villeneuve","Circuit Gilles Villeneuve","Montreal","Canada","Circuit_Gilles_Villeneuve"],
+    ["MONACO","monaco","Circuit de Monaco","Monte Carlo","Monaco","Circuit_de_Monaco"],
+    ["PORTUGAL","portimao","Algarve International Circuit","Portimão","Portugal","Algarve_International_Circuit"],
+    ["BRITISH","silverstone","Silverstone Circuit","Silverstone","UK","Silverstone_Circuit"],
+    ["AUSTRIAN","red_bull_ring","Red Bull Ring","Spielberg","Austria","Red_Bull_Ring"],
+    ["BELGIAN","spa","Circuit de Spa-Francorchamps","Spa","Belgium","Circuit_de_Spa-Francorchamps"],
+    ["HUNGARIAN","hungaroring","Hungaroring","Budapest","Hungary","Hungaroring"],
+    ["ITALIA","monza","Autodromo Nazionale di Monza","Monza","Italy","Monza_Circuit"],
+    ["ESPAÑA","madring","Madring","Madrid","Spain","Madring"],
+    ["AZERBAIJAN","baku","Baku City Circuit","Baku","Azerbaijan","Baku_City_Circuit"],
+    ["TURK","istanbul","Istanbul Park","Istanbul","Turkey","Istanbul_Park"],
+    ["SINGAPORE","marina_bay","Marina Bay Street Circuit","Singapore","Singapore","Marina_Bay_Street_Circuit"],
+    ["UNITED STATES","americas","Circuit of the Americas","Austin","USA","Circuit_of_the_Americas"],
+    ["MÉXICO","rodriguez","Autódromo Hermanos Rodríguez","Mexico City","Mexico","Autódromo_Hermanos_Rodríguez"],
+    ["SÃO PAULO","interlagos","Autódromo José Carlos Pace","São Paulo","Brazil","Interlagos_Circuit"],
+    ["LAS VEGAS","vegas","Las Vegas Strip Circuit","Las Vegas","USA","Las_Vegas_Grand_Prix"],
+    ["QATAR GRAND","losail","Lusail International Circuit","Lusail","Qatar","Lusail_International_Circuit"],
+    ["ABU DHABI","yas_marina","Yas Marina Circuit","Abu Dhabi","UAE","Yas_Marina_Circuit"]
+  ];
+
+  const SESSIONS = {
+    "Practice 1": "FirstPractice", "Practice 2": "SecondPractice", "Practice 3": "ThirdPractice",
+    "Sprint Qualification": "SprintQualifying", "Sprint Qualifying": "SprintQualifying",
+    "Sprint Race": "Sprint", "Sprint": "Sprint", "Qualifying": "Qualifying", "Race": "Race"
+  };
+
+  function parseIcs(text) {
+    const lines = text.replace(/\r?\n[ \t]/g, "").split(/\r?\n/); // unfold long lines
+    const byName = {};
+    let ev = null;
+    lines.forEach(function (line) {
+      if (line === "BEGIN:VEVENT") { ev = {}; return; }
+      if (!ev) return;
+      if (line.startsWith("SUMMARY:")) ev.summary = line.slice(8);
+      else if (line.startsWith("DTSTART")) ev.start = line.slice(line.indexOf(":") + 1);
+      else if (line === "END:VEVENT") {
+        const m = (ev.summary || "").match(/(FORMULA 1 .+?)\s+(\d{4}) - (.+)$/);
+        const t = (ev.start || "").match(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/);
+        ev = null;
+        // skips testing, date-only (TBC) entries and the welcome event
+        if (!m || !t || Number(m[2]) !== SEASON || /TESTING/.test(m[1])) return;
+        const key = SESSIONS[m[3].trim()];
+        if (!key) { console.warn("ics: unknown session", m[3]); return; }
+        const race = byName[m[1]] || (byName[m[1]] = { full: m[1] });
+        race[key] = { date: t[1] + "-" + t[2] + "-" + t[3], time: t[4] + ":" + t[5] + ":" + t[6] + "Z" };
+      }
+    });
+
+    const races = [];
+    Object.keys(byName).forEach(function (name) {
+      const r = byName[name];
+      const c = CIRCUITS.find(function (row) { return name.includes(row[0]); });
+      if (!c || !r.Race) { console.warn("ics: skipped", name); return; }
+      r.date = r.Race.date;
+      r.time = r.Race.time;
+      r.raceName = c[1] === "vegas" ? "Las Vegas Grand Prix"
+        : c[1] === "miami" ? "Miami Grand Prix"
+        : titleCase(name);
+      r.Circuit = {
+        circuitId: c[1], circuitName: c[2],
+        url: "https://en.wikipedia.org/wiki/" + c[5],
+        Location: { locality: c[3], country: c[4] }
+      };
+      delete r.full;
+      races.push(r);
+    });
+    races.sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
+    races.forEach(function (r, i) { r.round = String(i + 1); r.season = String(SEASON); });
+    return races;
+  }
+
+  // Removes "FORMULA 1" and the sponsor, keeping the Grand Prix name
+  const NAMES = {
+    "BAHRAIN":"Bahrain","SAUDI":"Saudi Arabian","AUSTRALIAN":"Australian","JAPANESE":"Japanese",
+    "CHINESE":"Chinese","CANADA":"Canadian","MONACO":"Monaco","PORTUGAL":"Portuguese",
+    "BRITISH":"British","AUSTRIAN":"Austrian","BELGIAN":"Belgian","HUNGARIAN":"Hungarian",
+    "ITALIA":"Italian","ESPAÑA":"Spanish","AZERBAIJAN":"Azerbaijan","TURK":"Turkish",
+    "SINGAPORE":"Singapore","UNITED STATES":"United States","MÉXICO":"Mexico City",
+    "SÃO PAULO":"São Paulo","QATAR GRAND":"Qatar","ABU DHABI":"Abu Dhabi"
+  };
+  function titleCase(name) {
+    const key = Object.keys(NAMES).find(function (k) { return name.includes(k); });
+    return NAMES[key] + " Grand Prix";
+  }
+
+  function getJson(path) {
+    return fetch(API + path).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
+  }
+
+  // Only switch once Jolpica's calendar is complete enough to draw
+  function ready(data) {
+    const t = data && data.MRData && data.MRData.RaceTable;
+    return !!t && Number(t.season) >= SEASON && t.Races.length >= 20 &&
+      t.Races.every(function (r) { return r.date && r.time && r.Qualifying; });
+  }
+
+  window.fetchSchedule = function () {
+    return getJson("current.json")
+      .then(function (d) { return ready(d) ? d : getJson(SEASON + ".json"); })
+      .then(function (d) {
+        if (!ready(d)) throw new Error("not published yet");
+        return d;
+      })
+      .catch(function (e) {
+        console.info("Using Formula_1.ics:", e.message);
+        return fetch(ICS_URL).then(function (r) {
+          if (!r.ok) throw new Error("Formula_1.ics HTTP " + r.status);
+          return r.text();
+        }).then(function (text) {
+          return { MRData: { RaceTable: { season: String(SEASON), Races: parseIcs(text) } } };
+        });
+      });
+  };
+  window.parseF1Ics = parseIcs;
+})();
+</script>
+<script>
 (function () {
   "use strict";
 
@@ -934,11 +1070,7 @@
     const refreshBtn = document.getElementById("refreshBtn");
     refreshBtn.classList.add("spinning");
     
-    fetch(API_URL)
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json();
-      })
+    window.fetchSchedule()
       .then(function (data) {
         const table = data.MRData && data.MRData.RaceTable;
         if (!table || !table.Races || !table.Races.length) throw new Error("No race data returned");

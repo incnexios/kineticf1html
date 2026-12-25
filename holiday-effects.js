@@ -25,8 +25,27 @@
   const piles = new Map(); // element -> snow heights along its top edge
   const ball = { x: 0, y: 0, vy: 0, r: 11, held: false, ready: false };
 
+  // Finds rounded boxes with a background or border, so no HTML edits are needed
+  let targets = [];
+  function scan() {
+    const found = [];
+    for (const el of document.body.querySelectorAll('*')) {
+      if (found.length >= 30) break;
+      if (el === canvas || found.some(f => f.contains(el))) continue;
+      const r = el.getBoundingClientRect();
+      if (r.width < 150 || r.height < 40 || r.width > innerWidth * 0.95) continue;
+      const css = getComputedStyle(el);
+      if (css.visibility === 'hidden' || css.opacity === '0') continue;
+      const painted = css.backgroundColor !== 'rgba(0, 0, 0, 0)' || parseFloat(css.borderTopWidth) > 0;
+      if (painted && parseFloat(css.borderTopLeftRadius) > 0) found.push(el);
+    }
+    targets = found;
+  }
+  scan();
+  setInterval(scan, 1000); // picks up content loaded later
+
   function surfaces() {
-    return [...document.querySelectorAll('[data-snow]')].map(el => {
+    return targets.filter(el => el.isConnected).map(el => {
       const box = el.getBoundingClientRect();
       const n = Math.max(2, Math.ceil(box.width / STEP) + 1);
       let pile = piles.get(el);

@@ -84,7 +84,7 @@
     for (const n of ['position','intervals','race_control','weather']) data[n].sort((a, b) => ms(a.date) - ms(b.date));
 
     stopLive();
-    ks.sess = {info: {Meeting: {Name: s.country_name + ' (replay)'}, Name: s.session_name}};
+    ks.sess = {info: {Meeting: {Name: s.country_name + ' (replay)', Location: s.location, Circuit: {ShortName: s.circuit_short_name}}, Name: s.session_name}};
     state.DriverList = {};
     data.drivers.forEach(d => state.DriverList[d.driver_number] = {Tla: d.name_acronym, TeamColour: d.team_colour, RacingNumber: d.driver_number});
     circuitKey = String(s.circuit_key); TM.ensureCircuit();
